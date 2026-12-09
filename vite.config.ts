@@ -3,5 +3,5 @@ import react from '@vitejs/plugin-react';
 
 export default defineConfig({
   plugins: [react()],
-  base: '/calculus-and-math-formulas/',
+  base: '/CALCULUS-AND-MATH-FORMULAS-/',
 });
